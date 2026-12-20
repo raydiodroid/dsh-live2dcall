@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-12",
+  "environment": "Apple M4 Pro 48 GiB, macOS 27.2.1, Chrome for Testing 156.0.8078.4 arm64, ANGLE Metal, WebGL2",
+  "workerSHA256": {
+    "980163d": "c6540814d95df4e864c8d706fddcb2196ee4022c4b6fb6044acedb8fc82ffde5",
+    "5fabfce": "b243e810e9bf7cde1bf1e7995e250d08af5e76206348ba07b1f1b2110d3d32a0",
+    "0.3.0": "8898871d6410ade8777ea73ad5cba1a4d57cc81e78616d2719e78b7c1d1be6da"
+  },
+  "legacyCoreSHA256": "25ae938cb4fe282ce189b357bcc97e603d1e1f7ec78bf04150d401c23cdc792f",
+  "phaseMs": 5000,
+  "metricOrderMs": [
+    "mean",
+    "median",
+    "p95",
+    "max"
+  ],
+  "cubismVsRelease": [
+    {
+      "build": "980163d",
+      "readyMs": 1011,
+      "phases": [
+        {
+          "gpu": [4.773, 5.137, 5.631, 6.642],
+          "target": 20,
+          "rssRendererMiB": 936.16,
+          "rssHelperMiB": 222.19,
+          "n": 101,
+          "realFPS": 20.19,
+          "interval": [49.996, 50, 50.1, 50.2],
+          "late": 0,
+          "core": [9.143, 9.1, 10.1, 11.9],
+          "gl": [1.72, 1.7, 2, 2],
+          "worker": [11.247, 11.2, 12.3, 14.3],
+          "sent": 0,
+          "observed": 0,
+          "lat": null,
+          "renderer": 22.93,
+          "gpuProcess": 5.14,
+          "cpu": 28.07
+        },
+        {
+          "gpu": [5.202, 5.423, 5.689, 5.851],
+          "target": 30,
+          "rssRendererMiB": 950.19,
+          "rssHelperMiB": 222.44,
+          "n": 150,
+          "realFPS": 29.99,
+          "interval": [33.333, 33.3, 33.4, 33.5],
+          "late": 0,
+          "core": [8.334, 8.4, 8.7, 9.4],
+          "gl": [1.45, 1.4, 1.6, 1.8],
+          "worker": [10.068, 10.1, 10.4, 11.4],
+          "sent": 36,
+          "observed": 36,
+          "lat": [27.258, 28, 42.5, 42.9],
+          "renderer": 30.49,
+          "gpuProcess": 6.21,
+          "cpu": 36.7
+        }
+      ],
+      "paused": true
+    },
+    {
+      "build": "0.3.0",
+      "readyMs": 1001,
+      "phases": [
+        {
+          "gpu": [3.733, 3.712, 5.303, 5.645],
+          "target": 20,
+          "rssRendererMiB": 941.59,
+          "rssHelperMiB": 222.94,
+          "n": 101,
+          "realFPS": 20.18,
+          "interval": [50, 50, 50.2, 50.3],
+          "late": 0,
+          "core": [4.781, 5, 5.9, 6.4],
+          "gl": [1.278, 1.3, 1.5, 1.7],
+          "worker": [6.776, 7.1, 8.1, 8.5],
+          "sent": 0,
+          "observed": 0,
+          "lat": null,
+          "renderer": 15.72,
+          "gpuProcess": 6.91,
+          "cpu": 22.63
+        },
+        {
+          "gpu": [3.119, 2.651, 4.751, 5.285],
+          "target": 30,
+          "rssRendererMiB": 957.02,
+          "rssHelperMiB": 223.08,
+          "n": 150,
+          "realFPS": 29.98,
+          "interval": [33.332, 33.3, 33.5, 33.7],
+          "late": 0,
+          "core": [4.223, 4.5, 5.6, 6.1],
+          "gl": [1.209, 1.2, 1.6, 1.8],
+          "worker": [6.015, 6.5, 7.7, 8.1],
+          "sent": 36,
+          "observed": 36,
+          "lat": [23.272, 24.2, 38.3, 38.3],
+          "renderer": 20.4,
+          "gpuProcess": 7.95,
+          "cpu": 28.35
+        }
+      ],
+      "paused": true
+    },
+    {
+      "build": "0.3.0",
+      "readyMs": 1008,
+      "phases": [
+        {
+          "gpu": [2.868, 2.453, 4.969, 5.222],
+          "target": 20,
+          "rssRendererMiB": 942.19,
+          "rssHelperMiB": 225.78,
+          "n": 100,
+          "realFPS": 19.98,
+          "interval": [50.001, 50, 50.4, 50.6],
+          "late": 0,
+          "core": [4.541, 4.7, 5.9, 6.1],
+          "gl": [1.236, 1.3, 1.5, 1.6],
+          "worker": [6.51, 6.7, 8.3, 8.7],
+          "sent": 0,
+          "observed": 0,
+          "lat": null,
+          "renderer": 14.86,
+          "gpuProcess": 6.31,
+          "cpu": 21.17
+        },
+        {
+          "gpu": [2.659, 2.515, 3.872, 6.148],
+          "target": 30,
+          "rssRendererMiB": 956.89,
+          "rssHelperMiB": 225.86,
+          "n": 150,
+          "realFPS": 29.98,
+          "interval": [33.333, 33.3, 33.6, 33.7],
+          "late": 0,
+          "core": [3.937, 4.1, 5.4, 6.3],
+          "gl": [1.155, 1.2, 1.5, 1.6],
+          "worker": [5.605, 5.8, 7.3, 8.3],
+          "sent": 36,
+          "observed": 36,
+          "lat": [22.478, 23.2, 38.2, 38.7],
+          "renderer": 18.9,
+          "gpuProcess": 7.45,
+          "cpu": 26.35
+        }
+      ],
+      "paused": true
+    },
+    {
+      "build": "980163d",
+      "readyMs": 1024,
+      "phases": [
+        {
+          "gpu": [3.249, 3.084, 5.107, 5.471],
+          "target": 20,
+          "rssRendererMiB": 936.73,
+          "rssHelperMiB": 223.56,
+          "n": 100,
+          "realFPS": 19.99,
+          "interval": [49.998, 50, 50.8, 51],
+          "late": 0,
+          "core": [9.326, 9.5, 10.2, 11],
+          "gl": [1.707, 1.7, 2, 2.4],
+          "worker": [11.424, 11.6, 12.5, 13.4],
+          "sent": 0,
+          "observed": 0,
+          "lat": null,
+          "renderer": 23.12,
+          "gpuProcess": 4.99,
+          "cpu": 28.11
+        },
+        {
+          "gpu": [5.421, 5.532, 5.748, 7.229],
+          "target": 30,
+          "rssRendererMiB": 950.44,
+          "rssHelperMiB": 224.38,
+          "n": 150,
+          "realFPS": 29.99,
+          "interval": [33.331, 33.3, 34.1, 34.3],
+          "late": 0,
+          "core": [8.212, 8.2, 8.5, 8.9],
+          "gl": [1.473, 1.5, 1.6, 1.7],
+          "worker": [9.971, 10, 10.3, 10.7],
+          "sent": 36,
+          "observed": 36,
+          "lat": [27.208, 28.3, 42.5, 43.6],
+          "renderer": 30.19,
+          "gpuProcess": 6.48,
+          "cpu": 36.67
+        }
+      ],
+      "paused": true
+    }
+  ],
+  "trialVsRelease": {
+    "trial": [
+      {
+        "build": "5fabfce",
+        "readyMs": 991,
+        "phases": [
+          {
+            "gpu": [2.518, 2.409, 3.163, 4.944],
+            "target": 20,
+            "rssRendererMiB": 943.39,
+            "rssHelperMiB": 220.7,
+            "n": 101,
+            "realFPS": 20.18,
+            "interval": [50, 50, 50.6, 50.7],
+            "late": 0,
+            "core": [4.618, 4.8, 6, 6.8],
+            "gl": [1.244, 1.3, 1.5, 1.7],
+            "worker": [6.607, 6.8, 8.4, 9.6],
+            "sent": 0,
+            "observed": 0,
+            "lat": null,
+            "renderer": 15.28,
+            "gpuProcess": 6.15,
+            "cpu": 21.43
+          },
+          {
+            "gpu": [3.055, 2.626, 5.126, 6.181],
+            "target": 30,
+            "rssRendererMiB": 958.16,
+            "rssHelperMiB": 220.81,
+            "n": 151,
+            "realFPS": 30.18,
+            "interval": [33.334, 33.3, 33.5, 33.6],
+            "late": 0,
+            "core": [3.897, 4, 5.4, 6.3],
+            "gl": [1.117, 1.1, 1.4, 1.6],
+            "worker": [5.521, 5.7, 7.4, 8.3],
+            "sent": 36,
+            "observed": 36,
+            "lat": [21.175, 21.6, 37.2, 39.9],
+            "renderer": 19.01,
+            "gpuProcess": 7.38,
+            "cpu": 26.39
+          }
+        ],
+        "paused": true
+      },
+      {
+        "build": "5fabfce",
+        "readyMs": 987,
+        "phases": [
+          {
+            "gpu": [2.966, 2.497, 4.763, 5.266],
+            "target": 20,
+            "rssRendererMiB": 943.47,
+            "rssHelperMiB": 222.17,
+            "n": 101,
+            "realFPS": 20.18,
+            "interval": [49.998, 50, 50.5, 50.9],
+            "late": 0,
+            "core": [4.467, 4.9, 5.8, 6.7],
+            "gl": [1.156, 1.2, 1.5, 1.6],
+            "worker": [6.343, 6.9, 8.3, 9.1],
+            "sent": 0,
+            "observed": 0,
+            "lat": null,
+            "renderer": 14.75,
+            "gpuProcess": 5.46,
+            "cpu": 20.21
+          },
+          {
+            "gpu": [3.081, 2.568, 4.85, 5.124],
+            "target": 30,
+            "rssRendererMiB": 958.38,
+            "rssHelperMiB": 222.27,
+            "n": 150,
+            "realFPS": 29.99,
+            "interval": [33.333, 33.3, 34.2, 34.5],
+            "late": 0,
+            "core": [3.807, 3.7, 5.2, 6.1],
+            "gl": [1.126, 1.1, 1.5, 1.6],
+            "worker": [5.44, 5.3, 7.1, 8.3],
+            "sent": 36,
+            "observed": 36,
+            "lat": [21.4, 21.4, 35.9, 36.6],
+            "renderer": 18.57,
+            "gpuProcess": 6.45,
+            "cpu": 25.02
+          }
+        ],
+        "paused": true
+      }
+    ],
+    "release": [
+      {
+        "build": "0.3.0",
+        "readyMs": 982,
+        "phases": [
+          {
+            "gpu": [2.848, 2.453, 5.092, 5.806],
+            "target": 20,
+            "rssRendererMiB": 944.94,
+            "rssHelperMiB": 221.14,
+            "n": 100,
+            "realFPS": 19.98,
+            "interval": [49.999, 50, 50.3, 50.8],
+            "late": 0,
+            "core": [4.356, 4.6, 5.6, 6.4],
+            "gl": [1.21, 1.3, 1.5, 1.6],
+            "worker": [6.264, 6.6, 7.8, 8.8],
+            "sent": 0,
+            "observed": 0,
+            "lat": null,
+            "renderer": 14.82,
+            "gpuProcess": 6.15,
+            "cpu": 20.97
+          },
+          {
+            "gpu": [2.696, 2.551, 4.276, 5.886],
+            "target": 30,
+            "rssRendererMiB": 959.27,
+            "rssHelperMiB": 221.28,
+            "n": 150,
+            "realFPS": 29.98,
+            "interval": [33.331, 33.3, 33.9, 34.4],
+            "late": 0,
+            "core": [4.039, 4.4, 5.5, 6.3],
+            "gl": [1.165, 1.2, 1.5, 1.7],
+            "worker": [5.707, 6.2, 7.6, 8.6],
+            "sent": 36,
+            "observed": 36,
+            "lat": [22.108, 21.5, 37.7, 38.1],
+            "renderer": 19.56,
+            "gpuProcess": 6.95,
+            "cpu": 26.51
+          }
+        ],
+        "paused": true
+      },
+      {
+        "build": "0.3.0",
+        "readyMs": 993,
+        "phases": [
+          {
+            "gpu": [2.522, 2.414, 3.844, 4.241],
+            "target": 20,
+            "rssRendererMiB": 942.02,
+            "rssHelperMiB": 221.09,
+            "n": 100,
+            "realFPS": 19.98,
+            "interval": [50.166, 50, 50.9, 67.4],
+            "late": 0,
+            "core": [4.193, 4.7, 5.9, 6.5],
+            "gl": [1.172, 1.3, 1.5, 1.8],
+            "worker": [6.115, 6.8, 8.4, 9.1],
+            "sent": 0,
+            "observed": 0,
+            "lat": null,
+            "renderer": 13.95,
+            "gpuProcess": 5.75,
+            "cpu": 19.7
+          },
+          {
+            "gpu": [2.553, 2.512, 2.859, 4.009],
+            "target": 30,
+            "rssRendererMiB": 956.39,
+            "rssHelperMiB": 221.19,
+            "n": 150,
+            "realFPS": 29.98,
+            "interval": [33.333, 33.3, 34.2, 34.4],
+            "late": 0,
+            "core": [3.796, 4.3, 5.4, 6.1],
+            "gl": [1.12, 1.1, 1.5, 1.7],
+            "worker": [5.429, 6, 7.7, 8.5],
+            "sent": 36,
+            "observed": 36,
+            "lat": [23.086, 24.5, 39.5, 40.9],
+            "renderer": 18.46,
+            "gpuProcess": 6.78,
+            "cpu": 25.24
+          }
+        ],
+        "paused": true
+      }
+    ]
+  },
+  "trialVsReleasePixels": [
+    {
+      "model": "large",
+      "preset": "desktop",
+      "frames": 192,
+      "total": 25069824,
+      "diff": 0,
+      "mouthDiff": 0,
+      "peak": 0.6547737804766846,
+      "visible": 10631464,
+      "read": 16
+    },
+    {
+      "model": "large",
+      "preset": "mobile",
+      "frames": 192,
+      "total": 14476800,
+      "diff": 0,
+      "mouthDiff": 0,
+      "peak": 0.6547737804766846,
+      "visible": 7196791,
+      "read": 16
+    },
+    {
+      "model": "small",
+      "preset": "desktop",
+      "frames": 192,
+      "total": 25069824,
+      "diff": 0,
+      "mouthDiff": 0,
+      "peak": 0.6547737804766846,
+      "visible": 20364102,
+      "read": 16
+    }
+  ],
+  "macOSWebKit": [
+    {
+      "size": [780, 1160],
+      "mobile": true,
+      "frames": 140,
+      "peak": 0.614398,
+      "observations": [],
+      "gestures": 4
+    },
+    {
+      "size": [780, 1160],
+      "mobile": true,
+      "frames": 140,
+      "peak": 0.651454,
+      "observations": [304038, 506984, 527743, 327320, 507443],
+      "gestures": 4
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "dsh-live2dcall",
+  "version": "0.3.7",
+  "license": "Apache-2.0",
+  "description": "Live2DCall 使用 Mochi2D 渲染形象，提供 DSH 原生语音通话，支持自由麦与按键说话，沿用普通会话与私有语音服务",
+  "type": "module",
+  "main": "./src/host/index.mjs",
+  "exports": {
+    ".": "./src/host/index.mjs",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "src/host/*.mjs",
+    "lib/client.js",
+    "lib/avatar-mochi-worker.js",
+    "lib/Mochi2D-LICENSE.txt",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 || >=0.2.3-alpha.1",
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "build:mochi": "node scripts/build-mochi.mjs",
+    "prepare": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs --release"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.0 <4.0.0",
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.1 || >=0.2.3-alpha.1",
+    "@deepseek-ai/dsh-storage-domain": ">=0.2.2-rc.1 || >=0.2.3-alpha.1",
+    "zod": "^4.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  }
+}
